@@ -6,7 +6,7 @@ Claude skills and downloadable resources for the Tentt Academy course: build a f
 
 | What | File |
 |---|---|
-| **Module 1 skill**: learn the lesson, audit a GTM system, check your audit, quiz yourself | [`module-1/tentt-academy-m1-gtm-audit.zip`](module-1/tentt-academy-m1-gtm-audit.zip) (source in [`module-1/skill/`](module-1/skill/tentt-academy-m1-gtm-audit)) |
+| **Module 1 skill**: learn the lesson, audit a GTM system, check your audit, quiz yourself, see what's in the course | [`module-1/tentt-academy-m1-gtm-audit.zip`](module-1/tentt-academy-m1-gtm-audit.zip) (source in [`module-1/skill/`](module-1/skill/tentt-academy-m1-gtm-audit)) |
 | Full-Stack GTM Model one-pager | [`module-1/resources/Module 1 - Full-Stack GTM Model one-pager.pdf`](module-1/resources) |
 | Build loop card | [`module-1/resources/Module 1 - Build loop card.pdf`](module-1/resources) |
 | Ledgerly sample case | [`module-1/resources/Module 1 - Ledgerly sample case.pdf`](module-1/resources) |
@@ -17,6 +17,7 @@ Claude skills and downloadable resources for the Tentt Academy course: build a f
 - **Run an audit**: on your company, a client's, or the Ledgerly example. It goes layer by layer through the six layers (Data, Intelligence, Orchestration, Channels, System of record, Measurement), marks each one in place, weak or missing, finds the biggest leak, and plans a build order for the full system.
 - **Check my audit**: review an audit you wrote yourself.
 - **Quiz me**: test yourself on Module 1.
+- **What's in the course?**: the modules, and where each layer of your system gets built.
 
 ## How to add a skill
 

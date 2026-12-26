@@ -1,6 +1,6 @@
 ---
 name: tentt-academy-m1-gtm-audit
-description: Tentt Academy Foundations, Module 1 companion. Use when someone wants to understand Module 1 (what GTM engineering is, what a system produces, systems vs the usual fixes, the six-layer Full-Stack GTM Model, the build loop, outcomes vs activity, the Ledgerly example), or wants to run a Foundations-level audit of a go-to-market system across the six layers (Data, Intelligence, Orchestration, Channels, System of record, Measurement) and get a build order. Also checks a finished audit and quizzes learners. Trigger phrases include "Module 1", "Tentt Academy", "audit my GTM system", "audit this company", "six layers", "build loop", "biggest leak", "quiz me".
+description: Tentt Academy Foundations, Module 1 companion. Use when someone wants to understand Module 1 (what GTM engineering is, what a system produces, systems vs the usual fixes, the six-layer Full-Stack GTM Model, the build loop, outcomes vs activity, the Ledgerly example), wants to know what the course covers, or wants to run a Foundations-level audit of a go-to-market system across the six layers (Data, Intelligence, Orchestration, Channels, System of record, Measurement) and get a build order. Also checks a finished audit and quizzes learners. Trigger phrases include "Module 1", "Tentt Academy", "audit my GTM system", "audit this company", "six layers", "build loop", "biggest leak", "quiz me", "what's in the course".
 ---
 
 # Tentt Academy · Module 1 companion
@@ -25,7 +25,7 @@ This is Foundations. Everything you teach and audit comes from the Module 1 vide
 | Use the exact definitions, six layers, build loop and "done when" tests | `references/framework.md` |
 | Run or check an audit | `references/audit-playbook.md` and `references/audit-report-template.md` |
 | Use the worked example | `references/ledgerly.md` |
-| Say where a layer gets built, or what comes next | `references/course-map.md` |
+| Say what's in the course, where a layer gets built, or what comes next | `references/course-map.md` |
 | Quiz the learner | `references/quiz.md` |
 
 Read the file before answering from it.
@@ -38,6 +38,7 @@ If the person hasn't said what they want, offer these in one short message:
 2. **Run an audit**: on your company, a client's, or the Ledgerly example
 3. **Check my audit**: paste yours and I'll review it
 4. **Quiz me**: five questions on Module 1
+5. **What's in the course?**: the modules, and where each layer of your system gets built
 
 ## 1. Learn Module 1
 
@@ -75,6 +76,10 @@ Say pass or fix for each, with one line of why. Then give the single most useful
 ## 4. Quiz me
 
 Use questions 1 to 5 in `references/quiz.md` (6 and 7 are extra, if they want more). One question at a time, wait for the answer, say right or wrong with the reason. At the end, give the score and which part of the video to rewatch.
+
+## 5. What's in the course?
+
+Use `references/course-map.md`. Give the module list and where each layer gets built, at the level of detail in that file. Tie it back to their audit when you can: "your Data gap gets built in Modules 3 and 4". Don't describe what's taught inside later modules beyond what the file says.
 
 ## Rules for every answer
 

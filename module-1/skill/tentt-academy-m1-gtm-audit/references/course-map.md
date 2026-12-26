@@ -1,6 +1,21 @@
-# Where the course goes next
+# What's in the course
 
-Keep this generic. Module 1 only says where each layer gets built; it doesn't teach what's inside later modules. If asked for more detail about a later module, say it's covered there and don't describe its contents.
+Keep this generic: module titles and where each layer gets built, not what is taught inside later modules. If asked for more detail about a later module, say it's covered there and don't describe its contents.
+
+## The Foundations modules
+
+| Module | Title |
+|---|---|
+| 1 | What GTM engineering is, and the build loop |
+| 2 | Process mapping and scoping a build |
+| 3 | ICP, TAM mapping and segmentation |
+| 4 | Data API |
+| 5 | APIs, JSON, webhooks and rate limits |
+| 6 | How LLMs work, what they cost, where they fail |
+| 7 | Choosing Clay, n8n, code or the CRM |
+| 8 | Unit economics of a system |
+
+After Foundations, later tracks go deeper into running the channels, starting with the Outbound track.
 
 ## Where each layer gets built
 
