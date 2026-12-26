@@ -4,7 +4,7 @@ Foundations · Module 1 · Tentt Academy
 
 Copy everything in the box into Claude (the free plan works) or any AI assistant, then answer its questions about how your GTM system works today. Use your own company, a client's, or the Ledgerly sample case.
 
-For a deeper audit (enrichment, outbound and sending setup, inbound, CRM, measurement), use the Module 1 skill instead.
+The Module 1 skill runs the same audit, and can also teach you the lesson, check your audit and quiz you.
 
 ```
 You are helping me audit a B2B go-to-market system using the Full-Stack GTM Model.

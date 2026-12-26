@@ -40,7 +40,7 @@ Every revenue system has the same six layers, whatever the company and the tools
 |---|---|---|---|---|
 | 01 | Data | Who should we target, and what do we know about them? | A list built from rules you can check, not job titles alone | Clay, Prospeo, Apify, Exa |
 | 02 | Intelligence | Who is ready now, and what do we say? | Research, scoring and a reason to reach out, on every row | Claude, OpenAI, scoring |
-| 03 | Orchestration | What happens next, in what order, and why? | Steps run on triggers, with an owner, not by copy and paste | n8n, code, Supabase |
+| 03 | Orchestration | What happens next, in what order, and why? | Steps run on triggers, with an owner, not by copy and paste | n8n, Clay, code |
 | 04 | Channels | How do we reach them? Email, LinkedIn, phone, ads, content | Each channel set up so it can scale safely | Email: Instantly, Smartlead, Email Bison, Lemlist. LinkedIn: HeyReach |
 | 05 | System of record | Where does every account and deal live? | One home and one ID per record; every reply and deal written back | HubSpot, Attio, Salesforce, Supabase |
 | 06 | Measurement | What did it cost, and what did it produce? | Cost per meeting and pipeline, with activity tracked to explain them | CRM reports, dashboards |
@@ -48,14 +48,14 @@ Every revenue system has the same six layers, whatever the company and the tools
 ### Where each layer gets built in the course
 | Layer | Module |
 |---|---|
-| Data | Module 3 (ICP, TAM, segmentation) and Module 4 (data API) |
-| Intelligence | Module 6 (how LLMs work, scoring) |
-| Orchestration | Module 5 (APIs, JSON, webhooks) and Module 7 (choosing Clay, n8n, code or the CRM) |
-| Channels | The Outbound track (sending setup) |
-| System of record | Module 2 (one home and one ID per record) and Module 5 (writing back) |
-| Measurement | Module 8 (unit economics, cost per meeting) |
+| Data | Modules 3 and 4 |
+| Intelligence | Module 6 |
+| Orchestration | Modules 5 and 7 |
+| Channels | The Outbound track, later in the course |
+| System of record | Modules 2 and 5 |
+| Measurement | Module 8 |
 
-Module 2 (process mapping and scoping) is how every build gets specced.
+Next is Module 2, process mapping and scoping a build. The audit is where it starts.
 
 The channel is the layer; the tool is just how you run it. Tools change every year; the six questions don't.
 

@@ -131,7 +131,7 @@ Intro; what GTM engineering is; how a system compares with the usual fixes; the 
   2. Don't worry about tools yet. You're working out where the pain is and how to relieve it.
   3. (On the slides) Missing is an answer; plan the whole system but build the biggest leak first.
 - The rest of the course fills the gaps. Come back to the audit as you learn; expect "eureka moments" that change it.
-- **Let Claude help:** the System Audit prompt (works on Claude's free plan or any AI assistant) asks one question at a time about how the system works today, layer by layer, then gives a table and a build order. This skill does the same, and more.
+- **Let Claude help:** the System Audit prompt (works on Claude's free plan or any AI assistant) asks one question at a time about how the system works today, layer by layer, then gives a table and a build order. This skill does the same.
 - **Done when:** all six layers marked in place, weak or missing; for every gap, what good looks like and how you'd build it; a build order for the full system, biggest leak first; saved where your team (or you) can find it.
 - Put on your analytical brain: audit it as well as you can with what you understand today.
 
