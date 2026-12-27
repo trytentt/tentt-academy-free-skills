@@ -53,7 +53,7 @@ Tools are kinds, not brands. The figures are part of the made-up example.
 | 06 | Data | Company by domain and contact by email, both in HubSpot; campaign ID and segment on every contact |
 | 07 | Triggers and integrations | Every Monday 07:00; each step starts when the one before finishes; tools connected by API; HubSpot updated on domain or email, never duplicated |
 | 08 | Build approach | Code written with Claude Code: one Python script, run on a schedule; API keys in environment variables, never in the code; kept in a private repository next to the spec |
-| 09 | Logic and prompts | ICP rules (written in Module 3); fit prompt v1 returns fit (yes, no, unclear) and a one-line reason |
+| 09 | Logic and prompts | ICP rules (written in the ICP, TAM and segmentation lesson); fit prompt v1 returns fit (yes, no, unclear) and a one-line reason |
 | 10 | Errors and ownership | Growth lead owns it and gets alerts. Retry 3 times, then log and alert. Fit unclear: flag for a person |
 | 11 | Tracking | Result = meeting booked. Campaign ID and segment stamped at creation. Touches counted from HubSpot |
 | 12 | Testing and done when | Step 02 tested on 50 known accounts (pass: 45 right). Done when 500 real accounts run through it and SDRs work only from its output |

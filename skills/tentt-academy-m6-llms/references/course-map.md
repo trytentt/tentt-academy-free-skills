@@ -12,7 +12,7 @@ Keep this generic: module titles and where each layer gets built, not what is ta
 | 4 | ICP, TAM mapping and segmentation |
 | 5 | APIs, JSON, webhooks and rate limits |
 | 6 | How LLMs work, what they cost, where they fail |
-| 7 | Choosing Clay, n8n, code or the CRM |
+| 7 | Choosing your tools |
 | 8 | Unit economics of a system |
 
 After Foundations, later tracks go deeper into running the channels, starting with the Outbound track.

@@ -114,4 +114,4 @@ Steps 3 to 5 can be dictated.
 - Resources: process map template, build spec template, Ledgerly's map and spec, the Process map skill, the Process Map prompt, and this Module 2 skill (ask questions about anything in the module).
 
 ### Up next (24:13)
-Your spec has an input called "ICP rules". Module 3 is where you write them: your ideal customer, your total addressable market, and how to segment it.
+Your spec has an input called "ICP rules". The ICP, TAM and segmentation lesson is where you write them: your ideal customer, your total addressable market, and how to segment it.

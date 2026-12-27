@@ -39,4 +39,4 @@ Ask one at a time. Show the options as A, B, C. After each answer, say right or 
 
 Use questions 1 to 5 for the standard quiz; 6 and 7 are extra if the learner wants more.
 
-Scoring (out of 5): 5/5 ready for Module 3. 3–4: rewatch the parts you missed. 0–2: rewatch the module before the task.
+Scoring (out of 5): 5/5: you're ready to build. 3–4: rewatch the parts you missed. 0–2: rewatch the module before the task.

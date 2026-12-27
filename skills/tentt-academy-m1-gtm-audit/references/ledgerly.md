@@ -21,7 +21,7 @@ Ledgerly is made up for teaching. Say so if asked. It carries through every Foun
 ## The leak
 **Data.** A third of the list doesn't fit, so a third of the research is wasted, a third of the emails go to the wrong people, and the Friday spreadsheet counts all of it. Better research, copy or sending can't fix a list picked by job title alone.
 
-**First thing to build:** a fit filter and an enrichment step, before anything reaches the sequencer. Module 2 scopes that build; Module 3 writes the rules.
+**First thing to build:** a fit filter and an enrichment step, before anything reaches the sequencer. Module 2 scopes that build; the ICP, TAM and segmentation lesson writes the rules.
 
 ## Where Ledgerly is going: the full system
 

@@ -8,11 +8,11 @@ Keep this generic: module titles and where each layer gets built, not what is ta
 |---|---|
 | 1 | What GTM engineering is, and the build loop |
 | 2 | Process mapping and scoping a build |
-| 3 | ICP, TAM mapping and segmentation |
-| 4 | Data API |
+| 3 | Data API |
+| 4 | ICP, TAM mapping and segmentation |
 | 5 | APIs, JSON, webhooks and rate limits |
 | 6 | How LLMs work, what they cost, where they fail |
-| 7 | Choosing Clay, n8n, code or the CRM |
+| 7 | Choosing your tools |
 | 8 | Unit economics of a system |
 
 After Foundations, later tracks go deeper into running the channels, starting with the Outbound track.
