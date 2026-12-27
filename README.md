@@ -26,6 +26,7 @@ The free track: build a full GTM system, end to end. Want them all at once? The 
 | Module 5: APIs, JSON and webhooks | [`tentt-academy-m5-apis-webhooks`](skills/tentt-academy-m5-apis-webhooks) | Learn the lesson, read any tool's API docs, find fields in JSON, fix API errors, build a webhook into a sheet with no duplicates, pick your keys, quiz yourself | [Get it](https://github.com/trytentt/tentt-academy-free-skills/releases/tag/apis-webhooks) |
 | Module 6: How LLMs work, what they cost, where they fail | [`tentt-academy-m6-llms`](skills/tentt-academy-m6-llms) | Learn the lesson, score your accounts with an AI step (label, prompt, test, then scale), cost an AI step per row and per run, write and check prompts, quiz yourself | [Get it](https://github.com/trytentt/tentt-academy-free-skills/releases/tag/llms) |
 | Module 7: Choosing your tools | [`tentt-academy-m7-choosing-tools`](skills/tentt-academy-m7-choosing-tools) | Learn the lesson, pick a tool for every box on your target map, check your stack, compare two tools for a job, quiz yourself | [Get it](https://github.com/trytentt/tentt-academy-free-skills/releases/tag/choosing-tools) |
+| Module 8: Unit economics of a system | [`tentt-academy-m8-unit-economics`](skills/tentt-academy-m8-unit-economics) | Learn the lesson, work back from a revenue goal to accounts a month, check your TAM holds it, work out inboxes and cost per meeting, find the number to fix first, quiz yourself | [Get it](https://github.com/trytentt/tentt-academy-free-skills/releases/tag/unit-economics) |
 
 ### More tracks
 
